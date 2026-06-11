@@ -3,7 +3,9 @@
 import SiteLayout from '@/components/SiteLayout';
 import PageHero from '@/components/PageHero';
 import AchievementsSection from '@/components/AchievementsSection';
+import OrgChart from '@/components/OrgChart';
 import ScrollReveal from '@/components/ScrollReveal';
+import SectionHeading from '@/components/SectionHeading';
 
 const values = [
   { icon: '🎯', title: 'Mission', desc: 'To provide world-class financial education that empowers individuals and organizations to achieve sustainable wealth management success.' },
@@ -137,6 +139,20 @@ export default function AboutPage() {
               </ScrollReveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Organization structure */}
+      <section style={{ padding: '100px 0', background: '#fff' }}>
+        <div className="container">
+          <ScrollReveal>
+            <SectionHeading subtitle="Governance" title="Organization Structure" />
+          </ScrollReveal>
+          <ScrollReveal delay={0.1} threshold={0.05}>
+            <div className="org-chart-scroll">
+              <OrgChart />
+            </div>
+          </ScrollReveal>
         </div>
       </section>
     </SiteLayout>
